@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-12-31 03:08:28 UTC",
+  "profiles": {
+    "codeforces": {
+      "handle": "Shahriyar_Joy",
+      "rating": 1036,
+      "maxRating": 1068,
+      "rank": "newbie",
+      "solved": 892,
+      "url": "https://codeforces.com/profile/Shahriyar_Joy",
+      "error": null
+    },
+    "codechef": {
+      "handle": "wisdom_fish_44",
+      "rating": 1221,
+      "maxRating": 1221,
+      "rank": "1★",
+      "solved": 12,
+      "url": "https://www.codechef.com/users/wisdom_fish_44",
+      "error": null
+    },
+    "atcoder": {
+      "handle": "ShahriyarAhammed",
+      "rating": null,
+      "maxRating": null,
+      "rank": "AC rank #584596",
+      "solved": 1,
+      "url": "https://atcoder.jp/users/ShahriyarAhammed",
+      "error": null
+    },
+    "cses": {
+      "handle": "299700",
+      "rating": null,
+      "maxRating": null,
+      "rank": "N/A",
+      "solved": 21,
+      "url": "https://cses.fi/user/299700",
+      "error": null
+    }
+  }
+}
